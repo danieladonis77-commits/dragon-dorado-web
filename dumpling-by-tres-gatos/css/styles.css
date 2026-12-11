@@ -180,3 +180,11 @@ footer .fine{opacity:.6;margin:0}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* puntuación Google Maps */
+.rating{display:inline-flex;align-items:center;gap:.5rem;margin:1.1rem .8rem 0 0;padding:.4rem .9rem;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:.88rem;transition:background .2s}
+.rating:hover{background:rgba(255,255,255,.22)}
+.rating .stars{color:var(--gold);letter-spacing:.08em}
+.rating strong{font-size:1rem}
+.where .rating{background:var(--wine);margin:.9rem 0 0}
+@media(max-width:860px){.hero-copy .rating{margin-right:0}}
